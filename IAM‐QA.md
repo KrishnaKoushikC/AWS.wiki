@@ -1,6 +1,6 @@
-**1. What is AWS IAM?**
+**1.  What is AWS IAM?**
 **Ans:** AWS Identity and Access Management (IAM) is a AWS Service that helps you manage who can access your AWS account and what they can do.With IAM, you can create and manage users, groups, and roles, and define permissions to control access to your AWS services and data securely.
-**2. How is authentication controlled in the IAM service?**
+**2.  How is authentication controlled in the IAM service?**
 **Ans:** IAM controls authentication by using usernames, passwords, access keys, MFA. It can also use login information from other providers, like Google or Microsoft, to confirm your identity before letting you into AWS services and resources.
 **3. Explain how IAM works in AWS?**
 **Ans:** AWS works as:
